@@ -22,14 +22,20 @@ på stockholmvattenochavfall.se.
   igen vid nästa lyckade poll, de tas aldrig bort.
 - Byter du adress via **Konfigurera** flyttas samma entiteter med (inga dubbletter).
 
-## Installation via HACS
+## Installation via Marketplace
 
-1. Installera [HACS](https://hacs.xyz/docs/setup/download) om du inte redan gjort det.
-2. HACS → **Integreringar** → menyn ⋮ → **Anpassade förråd**.
-3. Klistra in `https://github.com/vemsom/ha-svoa` och välj kategori **Integration**.
-4. Sök upp **SVOA sophämtning** i HACS och ladda ner.
-5. Starta om Home Assistant.
-6. **Inställningar → Enheter och tjänster → Lägg till integration → SVOA sophämtning**.
+Marketplace är Home Assistants inbyggda butik (heter HACS i äldre versioner – samma
+förråd och samma `hacs.json` används av båda).
+
+1. **Inställningar → Marketplace** (i Home Assistant 2026.11 och senare).
+2. Lägg till repot som anpassat förråd med GitHub-adressen
+   `https://github.com/vemsom/ha-svoa` och välj kategori **Integration**.
+   Ange repots URL – inte någon Marketplace-länk.
+3. Sök upp **SVOA sophämtning**, ladda ner och starta om Home Assistant.
+4. **Inställningar → Enheter och tjänster → Lägg till integration → SVOA sophämtning**.
+
+På äldre versioner (HACS): HACS → **Integreringar** → menyn ⋮ → **Anpassade förråd**,
+klistra in `https://github.com/vemsom/ha-svoa`, kategori **Integration**, ladda ner.
 
 ### Manuell installation
 
