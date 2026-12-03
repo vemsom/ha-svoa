@@ -1,0 +1,5 @@
+[
+  {"group": "Kärl 2 - papper och plast", "fetchFrequency": "Varannan vecka", "executionDate": "2026-12-11", "weekday": "Fredag"},
+  {"group": "Kärl 3 - glas och metall", "fetchFrequency": "Var 4:e vecka", "executionDate": "2026-12-18", "weekday": "Fredag"},
+  {"group": "Kärl 1 - restavfall och matavfall", "fetchFrequency": "Varannan vecka", "executionDate": "2026-12-11", "weekday": "Fredag"}
+]

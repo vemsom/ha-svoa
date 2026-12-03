@@ -1,0 +1,19 @@
+# Notis kvällen innan sophämtning.
+# Kräver att integrationen "SVOA sophämtning" är installerad och att
+# sensor.svoa_next_pickup finns. Byt notify-tjänst till din egen.
+alias: Sophämtning – notis kvällen innan
+description: Skickar en notis kl. 20:00 när sopbilen kommer dagen därpå.
+trigger:
+  - platform: time
+    at: "20:00:00"
+condition:
+  - condition: template
+    value_template: "{{ state_attr('sensor.svoa_next_pickup', 'days_until') | int(99) == 1 }}"
+action:
+  - action: notify.mobile_app_din_telefon
+    data:
+      title: Sopbilen kommer imorgon
+      message: >-
+        {{ state_attr('sensor.svoa_next_pickup', 'groups') | join(', ') }}
+        hämtas imorgon ({{ state_attr('sensor.svoa_next_pickup', 'weekday') }}).
+mode: single

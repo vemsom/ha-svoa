@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ange din adress",
+        "description": "Skriv gata och nummer, till exempel {example}. Adressen slås upp mot Stockholm Vatten och Avfall – ingen inloggning behövs.",
+        "data": {
+          "address": "Adress"
+        },
+        "data_description": {
+          "address": "Gata och husnummer, eventuellt med ort och postnummer."
+        }
+      },
+      "select": {
+        "title": "Välj adress",
+        "description": "Träffar för **{query}**. Välj den adress som är din.",
+        "data": {
+          "address": "Adress"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kunde inte nå stockholmvattenochavfall.se. Försök igen.",
+      "empty_address": "Ange en adress.",
+      "invalid_address": "Adressen har fel format. Ange gata, nummer, ort och postnummer.",
+      "invalid_response": "Oväntat svar från SVOA (troligen en felsida). Försök igen senare.",
+      "no_pickups": "Inga kommande hämtningar hittades för adressen.",
+      "no_results": "Inga adresser matchade sökningen. Prova med gatunummer, till exempel Sveavägen 21."
+    },
+    "abort": {
+      "already_configured": "Den här adressen är redan tillagd."
+    }
+  },
+  "options": {
+    "step": {
+      "address": {
+        "title": "Byt adress",
+        "description": "Skriv den nya adressen, till exempel {example}.",
+        "data": {
+          "address": "Adress"
+        }
+      },
+      "select": {
+        "title": "Välj adress",
+        "description": "Träffar för **{query}**. Välj den adress som är din.",
+        "data": {
+          "address": "Adress"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kunde inte nå stockholmvattenochavfall.se. Försök igen.",
+      "empty_address": "Ange en adress.",
+      "invalid_address": "Adressen har fel format. Ange gata, nummer, ort och postnummer.",
+      "invalid_response": "Oväntat svar från SVOA (troligen en felsida). Försök igen senare.",
+      "no_pickups": "Inga kommande hämtningar hittades för adressen.",
+      "no_results": "Inga adresser matchade sökningen. Prova med gatunummer, till exempel Sveavägen 21."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Enter your address",
+        "description": "Enter street name and number, for example {example}. The address is looked up at Stockholm Vatten och Avfall – no login required.",
+        "data": {
+          "address": "Address"
+        },
+        "data_description": {
+          "address": "Street and house number, optionally with city and postal code."
+        }
+      },
+      "select": {
+        "title": "Select address",
+        "description": "Matches for **{query}**. Select the address that is yours.",
+        "data": {
+          "address": "Address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach stockholmvattenochavfall.se. Try again.",
+      "empty_address": "Enter an address.",
+      "invalid_address": "The address format is invalid. Include street, number, city and postal code.",
+      "invalid_response": "Unexpected response from SVOA (probably an error page). Try again later.",
+      "no_pickups": "No upcoming collections were found for this address.",
+      "no_results": "No addresses matched the search. Try including the house number, for example Sveavägen 21."
+    },
+    "abort": {
+      "already_configured": "This address has already been added."
+    }
+  },
+  "options": {
+    "step": {
+      "address": {
+        "title": "Change address",
+        "description": "Enter the new address, for example {example}.",
+        "data": {
+          "address": "Address"
+        }
+      },
+      "select": {
+        "title": "Select address",
+        "description": "Matches for **{query}**. Select the address that is yours.",
+        "data": {
+          "address": "Address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach stockholmvattenochavfall.se. Try again.",
+      "empty_address": "Enter an address.",
+      "invalid_address": "The address format is invalid. Include street, number, city and postal code.",
+      "invalid_response": "Unexpected response from SVOA (probably an error page). Try again later.",
+      "no_pickups": "No upcoming collections were found for this address.",
+      "no_results": "No addresses matched the search. Try including the house number, for example Sveavägen 21."
+    }
+  }
+}
